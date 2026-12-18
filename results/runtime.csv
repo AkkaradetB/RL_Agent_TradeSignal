@@ -1,0 +1,8 @@
+step,seconds
+tune gate (9 settings),2.81
+build causal features,0.02
+memory model walk-forward,0.3
+RL agent walk-forward,0.04
+"baselines (buy & hold, trend rule, mean reversion, grid trading)",0.01
+futures backtests,0.04
+TOTAL,3.27

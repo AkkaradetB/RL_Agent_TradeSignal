@@ -1,0 +1,2 @@
+numpy>=1.24   # tested with 2.5.4
+pandas>=2.0   # tested with 3.1.0
