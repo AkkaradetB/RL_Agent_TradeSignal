@@ -24,7 +24,8 @@ Requires Python 3.10 or newer.
 
 ```bash
 pip install -r requirements.txt
-python run.py            # train -> validate -> test -> backtest; writes results/
+python run.py            # train -> validate -> test -> backtest; writes results/ and dashboard.html
+python run.py --dashboard  # rebuild dashboard.html from the existing results/ (no re-run)
 python run.py --check    # no-look-ahead check (should print ALL PASS)
 python sensitivity.py     # one-setting-at-a-time sensitivity analysis -> results/sensitivity.csv (~1 min)
 ```
@@ -37,7 +38,8 @@ Running `python run.py` reproduces every number in this README exactly. The pipe
 
 ```
 RL_Agent_Submission/
-├── run.py                  entry point: full pipeline or --check
+├── run.py                  entry point: full pipeline, --check or --dashboard
+├── dashboard.html          interactive results dashboard, written by run.py (open in a browser)
 ├── sensitivity.py          changes one setting at a time and re-runs everything
 ├── requirements.txt        numpy, pandas
 ├── src/
@@ -48,7 +50,8 @@ RL_Agent_Submission/
 │   ├── rl_agent.py         RL agent: state, action, reward, value, policy
 │   ├── baselines.py        buy & hold, trend rule, mean reversion, grid trading
 │   ├── backtest.py         $10k futures account with costs
-│   └── evaluate.py         hit rate, coverage, average outcome
+│   ├── evaluate.py         hit rate, coverage, average outcome
+│   └── dashboard.py        builds dashboard.html from the CSVs in results/
 ├── data/
 │   ├── train/              nasdaq100_2000-2012.csv       3,269 days
 │   ├── validation/         nasdaq100_2013-2017.csv       1,259 days

@@ -2,6 +2,7 @@
 
     python run.py              full pipeline: train -> validate -> test -> $10k futures backtest
     python run.py --check      no-look-ahead check (decisions must not change when future data is removed)
+    python run.py --dashboard  rebuild dashboard.html from the existing results/ (no re-run)
 
 All outputs go to results/.
 """
@@ -19,15 +20,22 @@ import pandas as pd
 from src.backtest import futures_backtest, signal_positions
 from src.baselines import run_buy_and_hold, run_grid_trading, run_mean_reversion, run_trend_rule
 from src.config import FUTURES_SPEC, SPLITS, Config
+from src.dashboard import build_dashboard
 from src.data import load_cross_assets, load_nasdaq
 from src.evaluate import metrics, period
 from src.features import build_features
 from src.memory_model import run_memory_model, tune_gate
 from src.rl_agent import rl_states, run_rl_agent
 
+# Windows consoles default to cp1252, which cannot print σ or ·; force UTF-8 output.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8")
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 OUT = os.path.join(HERE, "results")
+DASHBOARD = os.path.join(HERE, "dashboard.html")
 
 
 class Timer:
@@ -187,6 +195,12 @@ def main_run():
     pd.DataFrame(timer.rows).to_csv(os.path.join(OUT, "runtime.csv"), index=False)
     pd.Series(asdict(cfg)).to_csv(os.path.join(OUT, "config_used.csv"), header=["value"])
     print(f"\nTotal runtime {timer.rows[-1]['seconds']:.0f}s. Outputs written to {OUT}")
+    print(f"Dashboard written to {build_dashboard(OUT, DASHBOARD)}")
+    return 0
+
+
+def main_dashboard():
+    print(f"Dashboard written to {build_dashboard(OUT, DASHBOARD)}")
     return 0
 
 
@@ -215,5 +229,7 @@ def main_check():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="run the no-look-ahead check only")
+    ap.add_argument("--dashboard", action="store_true",
+                    help="rebuild dashboard.html from the existing results/ only")
     a = ap.parse_args()
-    sys.exit(main_check() if a.check else main_run())
+    sys.exit(main_check() if a.check else main_dashboard() if a.dashboard else main_run())
