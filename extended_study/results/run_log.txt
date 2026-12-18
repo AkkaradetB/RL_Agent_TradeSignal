@@ -1,0 +1,141 @@
+[PASS] look-ahead: decisions before the cut are unchanged by future data
+[PASS] look-ahead: MACD/RSI/momentum RL agent decisions before the cut are unchanged
+[PASS] look-ahead: momentum + memory model RL agent decisions before the cut are unchanged
+[PASS] look-ahead: RL agent decisions before the cut are unchanged
+[PASS] features are causal
+[PASS] gated hit rate 0.630 >= accept-all 0.568 (coverage 8.6%)
+[PASS] cluster outcome statistics are exact
+[PASS] MACD / RSI / Stochastic values are sane
+[PASS] mean-reversion signals point the right way
+[PASS] regimes: grid buys dips, regime RL agent has no look-ahead
+[PASS] stationary bootstrap indices
+ALL PASS
+
+== synthetic ==
+            model coverage       hit_rate       mean_signed_outcome       share_on_planted      
+                      mean   std     mean   std                mean   std             mean   std
+             full    0.322 0.024    0.656 0.027               0.287 0.058            0.027 0.006
+        no_gating    1.000 0.000    0.603 0.012               0.195 0.029            0.022 0.001
+      no_vol_gate    0.390 0.030    0.652 0.024               0.280 0.055            0.025 0.005
+  no_vol_features    0.331 0.021    0.661 0.020               0.294 0.037            0.026 0.011
+ no_vol_targeting    0.376 0.073    0.641 0.024               0.279 0.047            0.025 0.007
+     no_util_gate    0.324 0.025    0.656 0.026               0.287 0.058            0.027 0.006
+    no_indicators    0.256 0.026    0.657 0.013               0.292 0.027            0.022 0.009
+no_mean_reversion    0.267 0.027    0.653 0.022               0.270 0.051            0.025 0.006
+  no_cross_assets    0.322 0.024    0.656 0.027               0.287 0.058            0.027 0.006
+    no_retraction    0.283 0.021    0.691 0.020               0.351 0.043            0.026 0.011
+     removal_only    0.345 0.027    0.668 0.019               0.311 0.037            0.026 0.010
+       merge_only    0.306 0.018    0.675 0.023               0.329 0.050            0.028 0.013
+      ageing_only    0.282 0.015    0.687 0.017               0.339 0.038            0.030 0.010
+       kNN analog    1.000 0.000    0.640 0.012               0.269 0.029            0.022 0.001
+
+== NDX h=1 ==
+chosen gate: {'r_gate': 0.45, 't_min': 1.0}
+                             model  n_bars  n_accepted  coverage  hit_rate  z_vs_50  up_rate_accepted  z_vs_up_rate  mean_signed_outcome     IC   MAE  sharpe  turnover  time_in_market
+                              full 502.000      93.000     0.185     0.538    0.726             0.570        -0.628                0.031  0.011 0.823   0.151     0.241           0.185
+                         no_gating 502.000     502.000     1.000     0.522    0.982             0.582        -2.714                0.005  0.003 0.825   0.237     0.604           1.000
+                       no_vol_gate 502.000     101.000     0.201     0.545    0.896             0.574        -0.604                0.035  0.023 0.799   0.201     0.253           0.201
+                   no_vol_features 502.000     105.000     0.209     0.552    1.073             0.514         0.781               -0.087  0.196 0.792  -0.309     0.211           0.209
+                  no_vol_targeting 502.000     168.000     0.335     0.571    1.852             0.577        -0.156                0.057  0.000 0.871   0.482     0.291           0.335
+                      no_util_gate 502.000     106.000     0.211     0.538    0.777             0.566        -0.588                0.049  0.081 0.816   0.306     0.261           0.211
+                     no_indicators 502.000     128.000     0.255     0.531    0.707             0.516         0.354               -0.011 -0.069 0.833  -0.181     0.299           0.255
+                 no_mean_reversion 502.000      86.000     0.171     0.535    0.647             0.558        -0.434                0.013 -0.039 0.792  -0.191     0.201           0.171
+                   no_cross_assets 502.000     109.000     0.217     0.550    1.054             0.596        -0.976               -0.051 -0.066 0.770  -0.282     0.303           0.217
+                     no_retraction 502.000     126.000     0.251     0.556    1.247             0.587        -0.724                0.096  0.087 0.737   0.553     0.299           0.251
+                      removal_only 502.000     130.000     0.259     0.538    0.877             0.577        -0.888               -0.048 -0.008 0.816  -0.223     0.339           0.259
+                        merge_only 502.000      84.000     0.167     0.548    0.873             0.512         0.655                0.050  0.184 0.793   0.293     0.219           0.167
+                       ageing_only 502.000     134.000     0.267     0.552    1.209             0.612        -1.418                0.039  0.075 0.719   0.150     0.325           0.267
+                        kNN analog 502.000     502.000     1.000     0.488   -0.536             0.582        -4.253               -0.014 -0.008 0.779  -0.424     0.779           1.000
+                         AR direct 502.000     502.000     1.000     0.526    1.160             0.582        -2.533                0.012  0.074 0.767   0.117     0.281           1.000
+               mean reversion rule 502.000     289.000     0.576     0.478   -0.765             0.567        -3.087                0.058    NaN   NaN   0.498     0.243           0.576
+                        trend rule 502.000     456.000     0.908     0.581    3.465             0.581         0.000                0.072    NaN   NaN   1.159     0.006           0.908
+                          RL agent 502.000     130.000     0.259     0.485   -0.351             0.508        -0.526               -0.072 -0.101 0.929  -0.381     0.265           0.259
+      RL agent (MACD/RSI/momentum) 502.000     199.000     0.396     0.553    1.489             0.583        -0.863                0.037  0.044 0.768   0.244     0.193           0.396
+RL agent (momentum + memory model) 502.000      64.000     0.127     0.531    0.500             0.531         0.000                0.009  0.247 0.781   0.275     0.131           0.127
+                       always long 502.000     502.000     1.000     0.582    3.660             0.582         0.000                0.063    NaN   NaN   1.009     0.002           1.000
+  random abstention (matched cov.)     NaN         NaN     0.185     0.521      NaN               NaN           NaN                  NaN    NaN   NaN     NaN       NaN             NaN
+bootstrap: {
+ "hit_rate": {
+  "mean": 0.5392,
+  "lo": 0.4457,
+  "hi": 0.6264
+ },
+ "hit_minus_50": {
+  "mean": 0.0392,
+  "lo": -0.0543,
+  "hi": 0.1264
+ },
+ "hit_minus_up_rate_in_accepted": {
+  "mean": -0.0331,
+  "lo": -0.0834,
+  "hi": 0.0
+ },
+ "hit_minus_no_gating": {
+  "mean": 0.0165,
+  "lo": -0.064,
+  "hi": 0.0905
+ },
+ "hit_minus_kNN": {
+  "mean": 0.0507,
+  "lo": -0.0512,
+  "hi": 0.1424
+ },
+ "random_abstention_p_value": 0.408
+}
+
+== NDX h=5 ==
+chosen gate: {'r_gate': 0.45, 't_min': 1.0}
+                             model  n_bars  n_accepted  coverage  hit_rate  z_vs_50  up_rate_accepted  z_vs_up_rate  mean_signed_outcome     IC   MAE
+                              full 502.000     186.000     0.371     0.586    2.346             0.645        -1.686                0.124 -0.001 0.751
+                         no_gating 502.000     502.000     1.000     0.558    2.589             0.624        -3.040                0.100  0.022 0.807
+                       no_vol_gate 502.000     203.000     0.404     0.591    2.597             0.640        -1.463                0.117  0.017 0.735
+                   no_vol_features 502.000     181.000     0.361     0.652    4.088             0.657        -0.157                0.216 -0.008 0.734
+                  no_vol_targeting 502.000     271.000     0.540     0.601    3.341             0.613        -0.374                0.162 -0.159 0.769
+                      no_util_gate 502.000     205.000     0.408     0.561    1.746             0.649        -2.634                0.090 -0.035 0.785
+                     no_indicators 502.000     200.000     0.398     0.620    3.394             0.630        -0.293                0.164  0.015 0.765
+                 no_mean_reversion 502.000     179.000     0.357     0.598    2.616             0.626        -0.772                0.151  0.035 0.711
+                   no_cross_assets 502.000     213.000     0.424     0.620    3.494             0.624        -0.141                0.141 -0.010 0.696
+                     no_retraction 502.000     158.000     0.315     0.665    4.137             0.690        -0.688                0.273 -0.022 0.761
+                      removal_only 502.000     240.000     0.478     0.583    2.582             0.608        -0.793                0.107  0.047 0.728
+                        merge_only 502.000     241.000     0.480     0.618    3.672             0.631        -0.400                0.152  0.062 0.716
+                       ageing_only 502.000     180.000     0.359     0.639    3.727             0.650        -0.313                0.156  0.018 0.788
+                        kNN analog 502.000     502.000     1.000     0.564    2.856             0.624        -2.764                0.096  0.065 0.766
+                         AR direct 502.000     502.000     1.000     0.631    5.891             0.624         0.368                0.165  0.081 0.761
+               mean reversion rule 502.000     289.000     0.576     0.488   -0.412             0.571        -2.852                0.048    NaN   NaN
+                        trend rule 502.000     456.000     0.908     0.625    5.339             0.625         0.000                0.168    NaN   NaN
+                          RL agent 502.000     295.000     0.588     0.620    4.134             0.620         0.000                0.180  0.013 0.830
+      RL agent (MACD/RSI/momentum) 502.000     310.000     0.618     0.645    5.112             0.648        -0.119                0.192  0.035 0.704
+RL agent (momentum + memory model) 502.000     391.000     0.779     0.647    5.816             0.642         0.211                0.194  0.191 0.788
+                       always long 502.000     502.000     1.000     0.624    5.534             0.624         0.000                0.153    NaN   NaN
+  random abstention (matched cov.)     NaN         NaN     0.371     0.560      NaN               NaN           NaN                  NaN    NaN   NaN
+bootstrap: {
+ "hit_rate": {
+  "mean": 0.5843,
+  "lo": 0.5141,
+  "hi": 0.6465
+ },
+ "hit_minus_50": {
+  "mean": 0.0843,
+  "lo": 0.0141,
+  "hi": 0.1465
+ },
+ "hit_minus_up_rate_in_accepted": {
+  "mean": -0.0584,
+  "lo": -0.0968,
+  "hi": -0.0192
+ },
+ "hit_minus_no_gating": {
+  "mean": 0.0261,
+  "lo": -0.0285,
+  "hi": 0.0813
+ },
+ "hit_minus_kNN": {
+  "mean": 0.0196,
+  "lo": -0.051,
+  "hi": 0.0812
+ },
+ "random_abstention_p_value": 0.204
+}
+extra asset Gold Futures: 6598 days, status=ok
+
+report written to results\report.html

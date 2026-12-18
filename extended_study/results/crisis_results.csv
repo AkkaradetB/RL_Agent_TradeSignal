@@ -1,0 +1,271 @@
+crisis,asset,strategy,return,max_drawdown
+Dot-com bust,Nasdaq-100,buy and hold,-0.8240190736158368,-0.8289721195477741
+Dot-com bust,Nasdaq-100,"T-bills, cash (risk-free)",0.09924115411266499,0.0
+Dot-com bust,AXON,buy and hold,-0.32622473429951804,-0.8197674418604652
+Dot-com bust,AXON,"T-bills, cash (risk-free)",0.02732824244577503,0.0
+Dot-com bust,Gold Futures,buy and hold,0.16661953484076242,-0.08369252873563282
+Dot-com bust,Gold Futures,"T-bills, cash (risk-free)",0.06939427797170428,0.0
+Global financial crisis,Nasdaq-100,your rule (grid / buy / sell),-0.12103885639191181,-0.3418305959704251
+Global financial crisis,Nasdaq-100,RL on your rule,-0.12103885639191181,-0.3418305959704251
+Global financial crisis,Nasdaq-100,memory model,-0.007014879491764603,-0.013438555392377372
+Global financial crisis,Nasdaq-100,RL agent,-0.11630265634329828,-0.2038773389118701
+Global financial crisis,Nasdaq-100,RL agent (MACD/RSI/momentum),0.1713839083794233,-0.13147307762455174
+Global financial crisis,Nasdaq-100,RL agent (momentum + memory model),-0.13675990362958823,-0.27196426580143196
+Global financial crisis,Nasdaq-100,"RL mix, momentum-confirmed shorts",-0.13660870178639473,-0.15470481989878226
+Global financial crisis,Nasdaq-100,trend rule (200-day avg),-0.23526208643094426,-0.23526208643094426
+Global financial crisis,Nasdaq-100,mean-reversion rule,0.2460202312022013,-0.21772061730140113
+Global financial crisis,Nasdaq-100,buy and hold,-0.5338693317709833,-0.5371558729285655
+Global financial crisis,Nasdaq-100,"T-bills, cash (risk-free)",0.019280481195903976,0.0
+Global financial crisis,AXON,your rule (grid / buy / sell),-0.650766696502134,-0.8209945817083492
+Global financial crisis,AXON,RL on your rule,-0.047878822448687575,-0.6270201911997602
+Global financial crisis,AXON,memory model,-0.12671087479205057,-0.15625513788602052
+Global financial crisis,AXON,RL agent,0.5163566516917499,-0.16952766905065475
+Global financial crisis,AXON,RL agent (MACD/RSI/momentum),1.2004572455314553,-0.36732888327998403
+Global financial crisis,AXON,RL agent (momentum + memory model),-0.17421373256571382,-0.3048207415822036
+Global financial crisis,AXON,"RL mix, momentum-confirmed shorts",-0.20630223864783237,-0.3277297938036632
+Global financial crisis,AXON,trend rule (200-day avg),-0.2628574427589766,-0.2628574427589766
+Global financial crisis,AXON,mean-reversion rule,-0.6243536211485003,-0.6829132815640586
+Global financial crisis,AXON,buy and hold,-0.778424647970855,-0.839072644054713
+Global financial crisis,AXON,"T-bills, cash (risk-free)",0.019280481195903976,0.0
+Global financial crisis,Gold Futures,your rule (grid / buy / sell),-0.2151166144558707,-0.391596642596744
+Global financial crisis,Gold Futures,RL on your rule,-0.053716608286426326,-0.2569476599938909
+Global financial crisis,Gold Futures,memory model,-0.07326563053989599,-0.09594407970441643
+Global financial crisis,Gold Futures,RL agent,-0.07783215528433007,-0.16314896062275197
+Global financial crisis,Gold Futures,RL agent (MACD/RSI/momentum),-0.15637633633395998,-0.18016631607706035
+Global financial crisis,Gold Futures,RL agent (momentum + memory model),-0.06667907605671153,-0.13585912866282823
+Global financial crisis,Gold Futures,"RL mix, momentum-confirmed shorts",0.0453115946054794,-0.16168346615362428
+Global financial crisis,Gold Futures,trend rule (200-day avg),0.039719272854543464,-0.2320873728347248
+Global financial crisis,Gold Futures,mean-reversion rule,-0.24218310941100396,-0.31462198918702544
+Global financial crisis,Gold Futures,buy and hold,0.15847999777718935,-0.29734848484848553
+Global financial crisis,Gold Futures,"T-bills, cash (risk-free)",0.019280481195903976,0.0
+Euro debt crisis & US downgrade,Nasdaq-100,your rule (grid / buy / sell),-0.18386578993047353,-0.22467075887253074
+Euro debt crisis & US downgrade,Nasdaq-100,RL on your rule,-0.18386578993047353,-0.22467075887253074
+Euro debt crisis & US downgrade,Nasdaq-100,memory model,0.020446297513134093,-0.013019803834975918
+Euro debt crisis & US downgrade,Nasdaq-100,RL agent,0.0,0.0
+Euro debt crisis & US downgrade,Nasdaq-100,RL agent (MACD/RSI/momentum),0.17182998672703254,-0.021900872110429237
+Euro debt crisis & US downgrade,Nasdaq-100,RL agent (momentum + memory model),0.0841771636799693,-0.0667472206070876
+Euro debt crisis & US downgrade,Nasdaq-100,"RL mix, momentum-confirmed shorts",0.0841771636799693,-0.0667472206070876
+Euro debt crisis & US downgrade,Nasdaq-100,trend rule (200-day avg),-0.11103921247306903,-0.11103921247306903
+Euro debt crisis & US downgrade,Nasdaq-100,mean-reversion rule,0.006614411579426216,-0.10917164624391418
+Euro debt crisis & US downgrade,Nasdaq-100,buy and hold,-0.141954282082576,-0.16122187431720636
+Euro debt crisis & US downgrade,Nasdaq-100,"T-bills, cash (risk-free)",3.5069064436843433e-05,0.0
+Euro debt crisis & US downgrade,AXON,your rule (grid / buy / sell),-0.010751801839710029,-0.08758247296051569
+Euro debt crisis & US downgrade,AXON,RL on your rule,-0.04977240515579673,-0.13747319750906806
+Euro debt crisis & US downgrade,AXON,memory model,0.018892843562704487,-0.011806158483336215
+Euro debt crisis & US downgrade,AXON,RL agent,-0.091880011207912,-0.091880011207912
+Euro debt crisis & US downgrade,AXON,RL agent (MACD/RSI/momentum),-0.1520815416594602,-0.15592259508543482
+Euro debt crisis & US downgrade,AXON,RL agent (momentum + memory model),-0.10710105108974877,-0.10710105108974877
+Euro debt crisis & US downgrade,AXON,"RL mix, momentum-confirmed shorts",0.0,0.0
+Euro debt crisis & US downgrade,AXON,trend rule (200-day avg),-0.1524325453183314,-0.1524325453183314
+Euro debt crisis & US downgrade,AXON,mean-reversion rule,0.06842369562961692,-0.12474482995365865
+Euro debt crisis & US downgrade,AXON,buy and hold,-0.0001990543735223005,-0.15925058548009352
+Euro debt crisis & US downgrade,AXON,"T-bills, cash (risk-free)",3.5069064436843433e-05,0.0
+Euro debt crisis & US downgrade,Gold Futures,your rule (grid / buy / sell),0.07138931641577129,-0.1308229802018509
+Euro debt crisis & US downgrade,Gold Futures,RL on your rule,0.07138931641577129,-0.1308229802018509
+Euro debt crisis & US downgrade,Gold Futures,memory model,0.015359872142473918,-0.005910335933181798
+Euro debt crisis & US downgrade,Gold Futures,RL agent,0.0064299102940019726,-0.10455209186864323
+Euro debt crisis & US downgrade,Gold Futures,RL agent (MACD/RSI/momentum),0.06702413593592627,-0.00020000000000020002
+Euro debt crisis & US downgrade,Gold Futures,RL agent (momentum + memory model),-0.09907170206190108,-0.1604905927844743
+Euro debt crisis & US downgrade,Gold Futures,"RL mix, momentum-confirmed shorts",-0.06244169935598498,-0.18243411790408703
+Euro debt crisis & US downgrade,Gold Futures,trend rule (200-day avg),0.033954286149948,-0.15682744745062716
+Euro debt crisis & US downgrade,Gold Futures,mean-reversion rule,-0.0795832294802945,-0.15615003951342044
+Euro debt crisis & US downgrade,Gold Futures,buy and hold,0.033954286149948,-0.15682744745062716
+Euro debt crisis & US downgrade,Gold Futures,"T-bills, cash (risk-free)",3.5069064436843433e-05,0.0
+Gold crash,Nasdaq-100,your rule (grid / buy / sell),0.0155414191892278,-0.05383894246313592
+Gold crash,Nasdaq-100,RL on your rule,0.0155414191892278,-0.05383894246313592
+Gold crash,Nasdaq-100,memory model,-0.0021022796898362284,-0.02502952515654333
+Gold crash,Nasdaq-100,RL agent,0.014507079057491046,-0.0216425321060425
+Gold crash,Nasdaq-100,RL agent (MACD/RSI/momentum),-0.0012568883112866747,-0.035492280271954724
+Gold crash,Nasdaq-100,RL agent (momentum + memory model),0.015622593194298151,-0.000200000000000089
+Gold crash,Nasdaq-100,"RL mix, momentum-confirmed shorts",-0.015207901445754235,-0.030356251275471702
+Gold crash,Nasdaq-100,trend rule (200-day avg),0.040025075733845394,-0.05967724895673776
+Gold crash,Nasdaq-100,mean-reversion rule,0.05764774292546582,-0.05443212986207213
+Gold crash,Nasdaq-100,buy and hold,0.040025075733845394,-0.05967724895673776
+Gold crash,Nasdaq-100,"T-bills, cash (risk-free)",0.00010521089562098851,0.0
+Gold crash,AXON,your rule (grid / buy / sell),-0.10963758101343424,-0.13708288840260874
+Gold crash,AXON,RL on your rule,-0.15017937069605214,-0.17637498261715723
+Gold crash,AXON,memory model,0.0,0.0
+Gold crash,AXON,RL agent,-0.05394263682009337,-0.06485182431152203
+Gold crash,AXON,RL agent (MACD/RSI/momentum),0.021577835572574422,-0.02054871099050193
+Gold crash,AXON,RL agent (momentum + memory model),-0.006219517625145499,-0.006219517625145499
+Gold crash,AXON,"RL mix, momentum-confirmed shorts",-0.023561303497617203,-0.03811666513391576
+Gold crash,AXON,trend rule (200-day avg),0.11935290491234829,-0.1115745568300317
+Gold crash,AXON,mean-reversion rule,-0.04434365810550167,-0.11205502337920681
+Gold crash,AXON,buy and hold,0.11935290491234829,-0.1115745568300317
+Gold crash,AXON,"T-bills, cash (risk-free)",0.00010521089562098851,0.0
+Gold crash,Gold Futures,your rule (grid / buy / sell),0.17209012512435784,-0.09166773443382437
+Gold crash,Gold Futures,RL on your rule,-0.056002143284344164,-0.17958135719802482
+Gold crash,Gold Futures,memory model,0.012799347457047583,-0.001530006736222722
+Gold crash,Gold Futures,RL agent,0.0,0.0
+Gold crash,Gold Futures,RL agent (MACD/RSI/momentum),-0.017985649068213427,-0.017985649068213427
+Gold crash,Gold Futures,RL agent (momentum + memory model),0.0,0.0
+Gold crash,Gold Futures,"RL mix, momentum-confirmed shorts",0.0,0.0
+Gold crash,Gold Futures,trend rule (200-day avg),0.0,0.0
+Gold crash,Gold Futures,mean-reversion rule,-0.17167399833443542,-0.18986797334830408
+Gold crash,Gold Futures,buy and hold,-0.2352803933083608,-0.2430288188051547
+Gold crash,Gold Futures,"T-bills, cash (risk-free)",0.00010521089562098851,0.0
+China devaluation,Nasdaq-100,your rule (grid / buy / sell),-0.08999049778865442,-0.17840248281200477
+China devaluation,Nasdaq-100,RL on your rule,-0.09501986674783636,-0.18294322336454305
+China devaluation,Nasdaq-100,memory model,-0.04750378874098937,-0.05499479473862079
+China devaluation,Nasdaq-100,RL agent,0.00016256100175238153,-0.0021588400663398177
+China devaluation,Nasdaq-100,RL agent (MACD/RSI/momentum),-0.07073943456496767,-0.1029573025675733
+China devaluation,Nasdaq-100,RL agent (momentum + memory model),-0.03422024328863904,-0.08429606789767752
+China devaluation,Nasdaq-100,"RL mix, momentum-confirmed shorts",-0.05894039213258817,-0.09156733806853501
+China devaluation,Nasdaq-100,trend rule (200-day avg),-0.07757134400094323,-0.08371267348302047
+China devaluation,Nasdaq-100,mean-reversion rule,-0.009556707138928866,-0.11000230578601522
+China devaluation,Nasdaq-100,buy and hold,-0.13375860687518704,-0.16343331814666073
+China devaluation,Nasdaq-100,"T-bills, cash (risk-free)",0.00059817561235187,0.0
+China devaluation,AXON,your rule (grid / buy / sell),0.04069269971018219,-0.24075580097377136
+China devaluation,AXON,RL on your rule,0.10706746226013553,-0.22820626410813982
+China devaluation,AXON,memory model,0.049240366322122586,-0.012868237474668809
+China devaluation,AXON,RL agent,-0.08821932370955332,-0.1471343789653603
+China devaluation,AXON,RL agent (MACD/RSI/momentum),-0.12009774131361062,-0.12009774131361062
+China devaluation,AXON,RL agent (momentum + memory model),-0.06166153312925249,-0.11962278933295156
+China devaluation,AXON,"RL mix, momentum-confirmed shorts",-0.11160483300190605,-0.11160483300190605
+China devaluation,AXON,trend rule (200-day avg),0.0,0.0
+China devaluation,AXON,mean-reversion rule,0.16230376308951588,-0.19879278183267746
+China devaluation,AXON,buy and hold,-0.3749750678713709,-0.43491816056118504
+China devaluation,AXON,"T-bills, cash (risk-free)",0.00059817561235187,0.0
+China devaluation,Gold Futures,your rule (grid / buy / sell),-0.06954838125933016,-0.1367281960269675
+China devaluation,Gold Futures,RL on your rule,-0.1085697439307487,-0.1729321656567201
+China devaluation,Gold Futures,memory model,1.8027779202567373e-05,-0.04932447838448861
+China devaluation,Gold Futures,RL agent,-0.008669529400411213,-0.012187968008467331
+China devaluation,Gold Futures,RL agent (MACD/RSI/momentum),0.007827226232823392,-0.02095911455957533
+China devaluation,Gold Futures,RL agent (momentum + memory model),0.05007964237816287,-0.018650948602966344
+China devaluation,Gold Futures,"RL mix, momentum-confirmed shorts",0.020173636473658885,-0.000200000000000089
+China devaluation,Gold Futures,trend rule (200-day avg),0.04866188859278053,-0.046838731031377256
+China devaluation,Gold Futures,mean-reversion rule,-0.08959593490649909,-0.11854786306950216
+China devaluation,Gold Futures,buy and hold,0.12991413343215608,-0.11541375536661436
+China devaluation,Gold Futures,"T-bills, cash (risk-free)",0.00059817561235187,0.0
+Q4 2018 sell-off,Nasdaq-100,your rule (grid / buy / sell),-0.012975466062702945,-0.14520898255341008
+Q4 2018 sell-off,Nasdaq-100,RL on your rule,-0.06061383735561954,-0.16068509710169798
+Q4 2018 sell-off,Nasdaq-100,memory model,-0.002956290768330816,-0.002956290768330816
+Q4 2018 sell-off,Nasdaq-100,RL agent,-0.07257473290715155,-0.07257473290715155
+Q4 2018 sell-off,Nasdaq-100,RL agent (MACD/RSI/momentum),0.04917091553750352,-0.011623096032365665
+Q4 2018 sell-off,Nasdaq-100,RL agent (momentum + memory model),0.08956148136495767,-0.02060781418247637
+Q4 2018 sell-off,Nasdaq-100,"RL mix, momentum-confirmed shorts",0.04743888539711305,-0.04983388239168274
+Q4 2018 sell-off,Nasdaq-100,trend rule (200-day avg),-0.1693828218582858,-0.1693828218582858
+Q4 2018 sell-off,Nasdaq-100,mean-reversion rule,0.008857517977298723,-0.1058378393135021
+Q4 2018 sell-off,Nasdaq-100,buy and hold,-0.2285388728842318,-0.2285388728842318
+Q4 2018 sell-off,Nasdaq-100,"T-bills, cash (risk-free)",0.005283731323463492,0.0
+Q4 2018 sell-off,AXON,your rule (grid / buy / sell),0.03832604023276387,-0.22890455387408104
+Q4 2018 sell-off,AXON,RL on your rule,0.032684554203219696,-0.19547319000597896
+Q4 2018 sell-off,AXON,memory model,0.0,0.0
+Q4 2018 sell-off,AXON,RL agent,0.10460349505286826,-0.01180788255943821
+Q4 2018 sell-off,AXON,RL agent (MACD/RSI/momentum),0.0,0.0
+Q4 2018 sell-off,AXON,RL agent (momentum + memory model),0.0,0.0
+Q4 2018 sell-off,AXON,"RL mix, momentum-confirmed shorts",-0.11910225328092916,-0.20997078497605726
+Q4 2018 sell-off,AXON,trend rule (200-day avg),-0.24178171649751745,-0.24178171649751745
+Q4 2018 sell-off,AXON,mean-reversion rule,-0.1412657000069465,-0.15879269562176102
+Q4 2018 sell-off,AXON,buy and hold,-0.4055695836131987,-0.4055695836131987
+Q4 2018 sell-off,AXON,"T-bills, cash (risk-free)",0.005283731323463492,0.0
+Q4 2018 sell-off,Gold Futures,your rule (grid / buy / sell),0.01966462474723918,-0.013088551933282955
+Q4 2018 sell-off,Gold Futures,RL on your rule,0.01966462474723918,-0.013088551933282955
+Q4 2018 sell-off,Gold Futures,memory model,-0.013003592597933822,-0.03337639231818801
+Q4 2018 sell-off,Gold Futures,RL agent,0.014603445865057685,-0.008058549887712707
+Q4 2018 sell-off,Gold Futures,RL agent (MACD/RSI/momentum),-0.011432401504910872,-0.013221474910709685
+Q4 2018 sell-off,Gold Futures,RL agent (momentum + memory model),-0.04422359569699308,-0.04422359569699308
+Q4 2018 sell-off,Gold Futures,"RL mix, momentum-confirmed shorts",0.0,0.0
+Q4 2018 sell-off,Gold Futures,trend rule (200-day avg),0.002884234396570484,-0.007955618866729908
+Q4 2018 sell-off,Gold Futures,mean-reversion rule,0.013506409448814427,-0.01949909747151668
+Q4 2018 sell-off,Gold Futures,buy and hold,0.06751724848256657,-0.02977346278317128
+Q4 2018 sell-off,Gold Futures,"T-bills, cash (risk-free)",0.005283731323463492,0.0
+COVID crash and rebound,Nasdaq-100,your rule (grid / buy / sell),-0.4292721716622301,-0.4747479123888523
+COVID crash and rebound,Nasdaq-100,RL on your rule,-0.23577061965679502,-0.3282945130809013
+COVID crash and rebound,Nasdaq-100,memory model,-0.009800233163771765,-0.07290183293544983
+COVID crash and rebound,Nasdaq-100,RL agent,-0.14530650996568661,-0.16475565862066066
+COVID crash and rebound,Nasdaq-100,RL agent (MACD/RSI/momentum),0.07916473699032656,-0.01921040555211273
+COVID crash and rebound,Nasdaq-100,RL agent (momentum + memory model),0.08587911380001167,-0.09311921801761636
+COVID crash and rebound,Nasdaq-100,"RL mix, momentum-confirmed shorts",-0.11752155936387976,-0.25104318570680284
+COVID crash and rebound,Nasdaq-100,trend rule (200-day avg),-0.03578631291892709,-0.21859427889450112
+COVID crash and rebound,Nasdaq-100,mean-reversion rule,-0.15628391278484,-0.2322441437007936
+COVID crash and rebound,Nasdaq-100,buy and hold,0.04486897475948548,-0.28047410156982555
+COVID crash and rebound,Nasdaq-100,"T-bills, cash (risk-free)",0.0009665004327552573,0.0
+COVID crash and rebound,AXON,your rule (grid / buy / sell),-0.3069855963509064,-0.5050245657784431
+COVID crash and rebound,AXON,RL on your rule,-0.16327102873347943,-0.21710728377047883
+COVID crash and rebound,AXON,memory model,-0.03244415609910378,-0.03244415609910378
+COVID crash and rebound,AXON,RL agent,-0.16162495962866874,-0.16162495962866874
+COVID crash and rebound,AXON,RL agent (MACD/RSI/momentum),-0.3390512476950004,-0.3390512476950004
+COVID crash and rebound,AXON,RL agent (momentum + memory model),0.013973477564558356,-0.06723988267466663
+COVID crash and rebound,AXON,"RL mix, momentum-confirmed shorts",-0.16535520700170803,-0.3576873046101565
+COVID crash and rebound,AXON,trend rule (200-day avg),-0.05309571438761218,-0.32172327169709325
+COVID crash and rebound,AXON,mean-reversion rule,0.19573276025568154,-0.3004010251369067
+COVID crash and rebound,AXON,buy and hold,0.10359752679249334,-0.4083331714607846
+COVID crash and rebound,AXON,"T-bills, cash (risk-free)",0.0009665004327552573,0.0
+COVID crash and rebound,Gold Futures,your rule (grid / buy / sell),0.0465205411859837,-0.09127175866735582
+COVID crash and rebound,Gold Futures,RL on your rule,0.0465205411859837,-0.09127175866735582
+COVID crash and rebound,Gold Futures,memory model,0.008094329722321048,-0.02327094477685021
+COVID crash and rebound,Gold Futures,RL agent,0.018685367541803277,-0.07085207645498381
+COVID crash and rebound,Gold Futures,RL agent (MACD/RSI/momentum),-0.05065692713929215,-0.05065692713929215
+COVID crash and rebound,Gold Futures,RL agent (momentum + memory model),-0.09601552246218603,-0.09601552246218603
+COVID crash and rebound,Gold Futures,"RL mix, momentum-confirmed shorts",0.07925652784729031,-0.11776649746192913
+COVID crash and rebound,Gold Futures,trend rule (200-day avg),0.027917577580953035,-0.14085125064877002
+COVID crash and rebound,Gold Futures,mean-reversion rule,0.016832556438148183,-0.08123970085178167
+COVID crash and rebound,Gold Futures,buy and hold,0.11983945694446607,-0.11776649746192891
+COVID crash and rebound,Gold Futures,"T-bills, cash (risk-free)",0.0009665004327552573,0.0
+2022 rate-shock bear market,Nasdaq-100,your rule (grid / buy / sell),-0.3394536788216834,-0.35640387339331947
+2022 rate-shock bear market,Nasdaq-100,RL on your rule,-0.14388792541975703,-0.20587542865783193
+2022 rate-shock bear market,Nasdaq-100,memory model,-0.01743512118822277,-0.042146286513611075
+2022 rate-shock bear market,Nasdaq-100,RL agent,-0.16208813663511645,-0.19685025837444525
+2022 rate-shock bear market,Nasdaq-100,RL agent (MACD/RSI/momentum),0.02077587412688553,-0.07360916371280768
+2022 rate-shock bear market,Nasdaq-100,RL agent (momentum + memory model),-0.049180643259636,-0.15624004487726106
+2022 rate-shock bear market,Nasdaq-100,"RL mix, momentum-confirmed shorts",-0.08214607179331501,-0.1080413959006371
+2022 rate-shock bear market,Nasdaq-100,trend rule (200-day avg),-0.18788926910101966,-0.18788926910101966
+2022 rate-shock bear market,Nasdaq-100,mean-reversion rule,0.023181384789493942,-0.14575449293502962
+2022 rate-shock bear market,Nasdaq-100,buy and hold,-0.35296789369890047,-0.35296789369890047
+2022 rate-shock bear market,Nasdaq-100,"T-bills, cash (risk-free)",0.019473956301455875,0.0
+2022 rate-shock bear market,AXON,your rule (grid / buy / sell),-0.37547262117819,-0.5428385985770477
+2022 rate-shock bear market,AXON,RL on your rule,-0.3113418601965424,-0.49589412575025194
+2022 rate-shock bear market,AXON,memory model,0.0723491909500813,-0.12356308132946392
+2022 rate-shock bear market,AXON,RL agent,0.15091654669672705,-0.15609567043452088
+2022 rate-shock bear market,AXON,RL agent (MACD/RSI/momentum),0.2191747628239431,-0.07406225686773793
+2022 rate-shock bear market,AXON,RL agent (momentum + memory model),0.1220675922214538,-0.09183453319464063
+2022 rate-shock bear market,AXON,"RL mix, momentum-confirmed shorts",0.0996193729656667,-0.06801244021165642
+2022 rate-shock bear market,AXON,trend rule (200-day avg),0.17423130411827192,-0.17412902113030093
+2022 rate-shock bear market,AXON,mean-reversion rule,-0.37216580835656765,-0.44464653232404794
+2022 rate-shock bear market,AXON,buy and hold,0.07978467719240245,-0.4482045232300247
+2022 rate-shock bear market,AXON,"T-bills, cash (risk-free)",0.019473956301455875,0.0
+2022 rate-shock bear market,Gold Futures,your rule (grid / buy / sell),0.012065266314448264,-0.09518433903329437
+2022 rate-shock bear market,Gold Futures,RL on your rule,0.012065266314448264,-0.09518433903329437
+2022 rate-shock bear market,Gold Futures,memory model,0.044286753653000055,-0.03687738722621203
+2022 rate-shock bear market,Gold Futures,RL agent,-0.007465773477344229,-0.03251642714023206
+2022 rate-shock bear market,Gold Futures,RL agent (MACD/RSI/momentum),-0.0521651650160726,-0.0521651650160726
+2022 rate-shock bear market,Gold Futures,RL agent (momentum + memory model),-0.004918649026026456,-0.08249289413911964
+2022 rate-shock bear market,Gold Futures,"RL mix, momentum-confirmed shorts",-0.012690412755084979,-0.057333389853509775
+2022 rate-shock bear market,Gold Futures,trend rule (200-day avg),-0.062453619609770805,-0.15914114660211953
+2022 rate-shock bear market,Gold Futures,mean-reversion rule,-0.0062132207854692645,-0.12676981659946374
+2022 rate-shock bear market,Gold Futures,buy and hold,0.008521605420686473,-0.20183037243674462
+2022 rate-shock bear market,Gold Futures,"T-bills, cash (risk-free)",0.019473956301455875,0.0
+2025 tariff shock,Nasdaq-100,your rule (grid / buy / sell),-0.14362496193490282,-0.18610555181720057
+2025 tariff shock,Nasdaq-100,RL on your rule,-0.06585404165132136,-0.15371339002370288
+2025 tariff shock,Nasdaq-100,memory model,0.03096707519798958,-0.005248464302025413
+2025 tariff shock,Nasdaq-100,RL agent,-0.05242093749980414,-0.17529068388302627
+2025 tariff shock,Nasdaq-100,RL agent (MACD/RSI/momentum),0.007753939190233483,-0.10975273150726295
+2025 tariff shock,Nasdaq-100,RL agent (momentum + memory model),0.06955304516305172,-0.05349987724231464
+2025 tariff shock,Nasdaq-100,"RL mix, momentum-confirmed shorts",0.03485227902067933,-0.08420829283897546
+2025 tariff shock,Nasdaq-100,trend rule (200-day avg),-0.07579801212863091,-0.09609705215214759
+2025 tariff shock,Nasdaq-100,mean-reversion rule,-0.051160239271165975,-0.1271152495235507
+2025 tariff shock,Nasdaq-100,buy and hold,-0.037829821848432976,-0.2294699911915271
+2025 tariff shock,Nasdaq-100,"T-bills, cash (risk-free)",0.011582358728693398,0.0
+2025 tariff shock,AXON,your rule (grid / buy / sell),0.006783503621500264,-0.27909258039343876
+2025 tariff shock,AXON,RL on your rule,0.017934005716438994,-0.21375208738690799
+2025 tariff shock,AXON,memory model,0.0663999137830722,-0.00019999999999986695
+2025 tariff shock,AXON,RL agent,0.0,0.0
+2025 tariff shock,AXON,RL agent (MACD/RSI/momentum),0.010126431709844619,-0.00019999999999997797
+2025 tariff shock,AXON,RL agent (momentum + memory model),0.1621184485065934,-0.04236443433648018
+2025 tariff shock,AXON,"RL mix, momentum-confirmed shorts",0.06120933572417009,-0.24935413360058645
+2025 tariff shock,AXON,trend rule (200-day avg),0.26419000526193503,-0.1632550161078149
+2025 tariff shock,AXON,mean-reversion rule,0.08030292693939423,-0.1632550161078149
+2025 tariff shock,AXON,buy and hold,0.26419000526193503,-0.1632550161078149
+2025 tariff shock,AXON,"T-bills, cash (risk-free)",0.011582358728693398,0.0
+2025 tariff shock,Gold Futures,your rule (grid / buy / sell),0.10803974473744393,-0.06919101976469177
+2025 tariff shock,Gold Futures,RL on your rule,0.10803974473744393,-0.06919101976469177
+2025 tariff shock,Gold Futures,memory model,-0.04082358931184604,-0.04940692244935552
+2025 tariff shock,Gold Futures,RL agent,0.0007580762262022755,-0.035736824738289985
+2025 tariff shock,Gold Futures,RL agent (MACD/RSI/momentum),0.007928984789284721,-0.00019999999999997797
+2025 tariff shock,Gold Futures,RL agent (momentum + memory model),0.002490440660497084,-0.019729273062646047
+2025 tariff shock,Gold Futures,"RL mix, momentum-confirmed shorts",0.16359880489136613,-0.047828499300032634
+2025 tariff shock,Gold Futures,trend rule (200-day avg),0.11993687896293204,-0.0695121595188739
+2025 tariff shock,Gold Futures,mean-reversion rule,0.0534059873688526,-0.07498298959492455
+2025 tariff shock,Gold Futures,buy and hold,0.11993687896293204,-0.0695121595188739
+2025 tariff shock,Gold Futures,"T-bills, cash (risk-free)",0.011582358728693398,0.0

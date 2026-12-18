@@ -3,6 +3,9 @@
     python run.py              full pipeline: train -> validate -> test -> $10k futures backtest
     python run.py --check      no-look-ahead check (decisions must not change when future data is removed)
     python run.py --dashboard  rebuild dashboard.html from the existing results/ (no re-run)
+    python run.py --extended   NDX + AXON + Gold study: rebuild report.html from the trained
+                               extended_study/results/run_cache.pkl (no retraining)
+    python run.py --extended --retrain   retrain that study from scratch (~10 min, overwrites the cache)
 
 All outputs go to results/.
 """
@@ -10,6 +13,8 @@ from __future__ import annotations
 
 import argparse
 import os
+import shutil
+import subprocess
 import sys
 import time
 from dataclasses import asdict, replace
@@ -36,6 +41,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 OUT = os.path.join(HERE, "results")
 DASHBOARD = os.path.join(HERE, "dashboard.html")
+EXTENDED = os.path.join(HERE, "extended_study")
 
 
 class Timer:
@@ -204,6 +210,26 @@ def main_dashboard():
     return 0
 
 
+def main_extended(retrain: bool = False):
+    """Run the extended NDX + AXON + Gold study on its trained package in extended_study/.
+    Default: load results/run_cache.pkl and rebuild the report. --retrain: run everything again."""
+    script = os.path.join(EXTENDED, "vol_selective.py")
+    cache = os.path.join(EXTENDED, "results", "run_cache.pkl")
+    if not retrain and not os.path.exists(cache):
+        print(f"No trained cache at {cache}: run `python run.py --extended --retrain` first")
+        return 1
+    print("Retraining the extended study (about 10 minutes)..." if retrain
+          else f"Loading the trained study from {cache}", flush=True)
+    # Separate process: the cache was pickled by vol_selective.py run as a script.
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+    rc = subprocess.call([sys.executable, script, "all" if retrain else "report"], cwd=EXTENDED, env=env)
+    if rc != 0:
+        return rc
+    shutil.copyfile(os.path.join(EXTENDED, "results", "report.html"), os.path.join(HERE, "report.html"))
+    print(f"Report written to {os.path.join(HERE, 'report.html')}")
+    return 0
+
+
 def main_check():
     """No look-ahead: cut every data file at a date, rerun, and compare decisions up to the cut.
     Decisions must be identical: the model never used data it would not have had on that day."""
@@ -231,5 +257,12 @@ if __name__ == "__main__":
     ap.add_argument("--check", action="store_true", help="run the no-look-ahead check only")
     ap.add_argument("--dashboard", action="store_true",
                     help="rebuild dashboard.html from the existing results/ only")
+    ap.add_argument("--extended", action="store_true",
+                    help="NDX + AXON + Gold study: rebuild report.html from the trained cache in extended_study/")
+    ap.add_argument("--retrain", action="store_true", help="with --extended: retrain instead of loading the cache")
     a = ap.parse_args()
+    if a.retrain and not a.extended:
+        ap.error("--retrain only applies with --extended")
+    if a.extended:
+        sys.exit(main_extended(a.retrain))
     sys.exit(main_check() if a.check else main_dashboard() if a.dashboard else main_run())

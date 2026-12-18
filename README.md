@@ -26,6 +26,7 @@ Requires Python 3.10 or newer.
 pip install -r requirements.txt
 python run.py            # train -> validate -> test -> backtest; writes results/ and dashboard.html
 python run.py --dashboard  # rebuild dashboard.html from the existing results/ (no re-run)
+python run.py --extended   # NDX + AXON + Gold study: rebuild report.html from its trained cache (~1 min)
 python run.py --check    # no-look-ahead check (should print ALL PASS)
 python sensitivity.py     # one-setting-at-a-time sensitivity analysis -> results/sensitivity.csv (~1 min)
 ```
@@ -38,7 +39,7 @@ Running `python run.py` reproduces every number in this README exactly. The pipe
 
 ```
 RL_Agent_Submission/
-├── run.py                  entry point: full pipeline, --check or --dashboard
+├── run.py                  entry point: full pipeline, --check, --dashboard or --extended
 ├── dashboard.html          interactive results dashboard, written by run.py (open in a browser)
 ├── sensitivity.py          changes one setting at a time and re-runs everything
 ├── requirements.txt        numpy, pandas
@@ -62,7 +63,8 @@ RL_Agent_Submission/
 │   └── RL_AGENT_EXPLAINED.md   full explanation of the agent
 ├── slides/
 │   └── presentation_slides.pdf the slides used in the 8-minute video
-└── results/                written by run.py (see section 6)
+├── results/                written by run.py (see section 6)
+└── extended_study/         earlier, wider study: NDX + AXON + Gold, trained cache (see section 9)
 ```
 
 ---
@@ -356,3 +358,34 @@ The agent's daily actions in the test were **389 long, 2 short and 111 cash**.
 - The agent is mostly long, so it does not protect well in a sharp fall; it had the largest drawdown.
 - Futures roll costs and financing are not modelled.
 - Index data is close-only, so there are no intraday stops.
+
+---
+
+## 9. Extended study: Nasdaq-100, AXON and Gold (`extended_study/`)
+
+`extended_study/` holds the earlier, wider version of the project that `report.html` comes from. It tests the selective memory model and three RL agents on the Nasdaq-100 for the next day and the next 5 days. It also applies the NDX-tuned model, without retuning, to AXON shares and Gold Futures, and runs a synthetic check with planted patterns.
+
+| Path | Content |
+|---|---|
+| `vol_selective.py` | the full study in one script: features, memory model, RL agents, backtests, report |
+| `NASDAQ100.csv` | daily Nasdaq-100 close (FRED) |
+| `Download Data - STOCK_US_XNAS_AXON.csv` | AXON daily prices, extra test asset |
+| `Gold Futures Historical Data.csv` | Gold Futures daily prices (Investing.com), extra test asset |
+| `macro/` | US bonds (IEF), 3-month T-bill yield, US CPI |
+| `results/run_cache.pkl` | **the trained run**: the synthetic results and the NDX runs for both horizons (tuned settings, daily decisions, tables), saved by the last full run. AXON and Gold are re-scored from their CSVs with those settings |
+| `results/*.csv` | tuning, validation, test, backtest, crisis and regime tables from that run |
+| `results/test_2024_now/`, `results/validation_2013_2017/` | the same tables restricted to the test and validation windows |
+| `results/run_log.txt` | console log of the last full run, including the self-tests |
+
+Run it on the trained package from the submission root:
+
+```bash
+python run.py --extended             # load results/run_cache.pkl, rebuild the report (~1 min, no retraining)
+python run.py --extended --retrain   # retrain the whole study from scratch (~10 min, overwrites the cache)
+```
+
+Both write `extended_study/results/report.html` and copy it to `report.html` in the submission root. With the cache as shipped, the rebuilt report is identical byte for byte to the one submitted.
+
+`vol_selective.py` can also be run directly from any folder: it always reads its data and trained cache from `extended_study/`. For example, `python extended_study/vol_selective.py selftest` runs the look-ahead and sanity checks only.
+
+`run_cache.pkl` is a Python pickle of pandas objects. Load it only with this project's code and a pandas version close to the one in `requirements.txt`.
